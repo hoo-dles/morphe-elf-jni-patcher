@@ -1,6 +1,6 @@
 /**
  * Copyright 2026 Hoo-dles
- * https://github.com/hoo-dles/elf-jni-patcher
+ * https://github.com/hoo-dles/morphe-elf-jni-patcher
  */
 
 #include <jni.h>
