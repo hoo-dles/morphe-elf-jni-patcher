@@ -31,6 +31,23 @@
       }
     },
     {
+      "name": "linux-arm64",
+      "displayName": "Linux ARM64",
+      "inherits": "base",
+      "generator": "Ninja",
+      "cacheVariables": {
+        "VCPKG_TARGET_TRIPLET": "arm64-linux",
+        "CMAKE_SYSTEM_NAME": "Linux",
+        "CMAKE_SYSTEM_PROCESSOR": "aarch64",
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_CXX_COMPILER": "clang++",
+        "CMAKE_CXX_COMPILER_TARGET": "aarch64-linux-gnu",
+        "CMAKE_SHARED_LINKER_FLAGS_RELEASE": "-s -Wl,--gc-sections -static-libstdc++ -static-libgcc",
+        "CMAKE_CXX_FLAGS_RELEASE": "-Os -ffunction-sections -fdata-sections",
+        "JAVA_HOME": "/usr/lib/jvm/java-21-openjdk-amd64"
+      }
+    },
+    {
       "name": "android-arm64",
       "displayName": "Android ARM64 (NDK)",
       "inherits": "base",
